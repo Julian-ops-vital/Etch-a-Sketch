@@ -31,7 +31,17 @@ function createGrid(size) {
     const changeColor = document.querySelectorAll(".square")
     changeColor.forEach(sqr => {
         sqr.addEventListener("mouseover", function (e) {
-            e.target.style.backgroundColor= getRandomColor()
+
+            let opacity = Number(e.target.style.opacity)
+
+            if(opacity === 0){
+                e.target.style.backgroundColor= getRandomColor()
+                e.target.style.opacity = "0.1"
+            }else {
+                e.target.style.opacity = opacity + 0.1
+            }
+        
+            
         })
     });
 }
