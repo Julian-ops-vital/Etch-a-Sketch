@@ -31,7 +31,17 @@ function createGrid(size) {
     const changeColor = document.querySelectorAll(".square")
     changeColor.forEach(sqr => {
         sqr.addEventListener("mouseover", function (e) {
-            e.target.classList.add("change-color")
+            e.target.style.backgroundColor= getRandomColor()
         })
     });
+}
+
+function getRandomColor(){
+    let randomNum = Math.floor(Math.random() * 16777216)
+    let HexColor = randomNum.toString(16)
+
+    while (HexColor.length < 6){
+        HexColor += "0"
+    }
+    return "#" + HexColor
 }
