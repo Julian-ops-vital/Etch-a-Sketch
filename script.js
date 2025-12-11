@@ -3,8 +3,14 @@ const container = document.querySelector(".main-container")
 for(let i = 0; i < 16; i++){
     let div = document.createElement("div")
     div.style.display = 'flex'
-    for(i=0; i < 16; i++){
-        div.append(document.createElement)
+    div.style.height = "30px"
+    for(let j =0; j < 16; j++){
+        const square = document.createElement("div")
+        square.style.border = "1px solid black"
+        square.style.flex = 1
+        square.classList.add("change-color")
+        div.appendChild(square)
     }
-    container.append(div)
+    container.appendChild(div)
 }
+
