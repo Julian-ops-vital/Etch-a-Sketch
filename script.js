@@ -8,9 +8,15 @@ for(let i = 0; i < 16; i++){
         const square = document.createElement("div")
         square.style.border = "1px solid black"
         square.style.flex = 1
-        square.classList.add("change-color")
+        square.classList.add('square')
         div.appendChild(square)
     }
     container.appendChild(div)
 }
 
+const changeColor = document.querySelectorAll(".square")
+changeColor.forEach(sqr => {
+    sqr.addEventListener("mouseover", function (e) {
+        e.target.classList.add("change-color")
+    })
+});

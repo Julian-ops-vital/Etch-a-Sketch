@@ -1,5 +1,3 @@
-
-.change-color:hover {
+.change-color {
     background-color: black;
-    cursor: pointer;
 }
