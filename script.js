@@ -22,5 +22,9 @@ changeColor.forEach(sqr => {
 });
 
 function changeSize(){
-    window.prompt("What will be the new size of the grid")
+    let size
+    do {
+    size = window.prompt("What will be the new size of the grid")
+    } while (size <= 0 || size > 100)
+    createGrid(size)
 }
