@@ -20,3 +20,7 @@ changeColor.forEach(sqr => {
         e.target.classList.add("change-color")
     })
 });
+
+function changeSize(){
+    window.prompt("What will be the new size of the grid")
+}
